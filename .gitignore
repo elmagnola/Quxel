@@ -1,0 +1,21 @@
+# Python build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Arch package build (./install.sh, makepkg)
+.makepkg/
+pkg/
+*.pkg.tar.zst
+tkinterdnd2-*.whl
+
+# compiled gettext catalogs (generated from the .po files)
+*.mo
+
+# misc
+.DS_Store
+.directory
+.coverage
+tests/

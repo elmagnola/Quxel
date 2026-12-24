@@ -1,0 +1,1218 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Quxel 0.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 09:44-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: file_browser.py:88
+msgid "Select image"
+msgstr ""
+
+#: file_browser.py:133
+msgid "Hidden"
+msgstr ""
+
+#: file_browser.py:144 __main__.py:2556
+msgid "Name"
+msgstr ""
+
+#: file_browser.py:145
+msgid "Size"
+msgstr ""
+
+#: file_browser.py:146
+msgid "Modified"
+msgstr ""
+
+#: file_browser.py:158 __main__.py:2797 __main__.py:3384
+msgid "Preview"
+msgstr ""
+
+#: file_browser.py:162 file_browser.py:258
+msgid "Select a file"
+msgstr ""
+
+#: file_browser.py:169
+msgid "File name"
+msgstr ""
+
+#: file_browser.py:173 __main__.py:2488
+msgid "Open"
+msgstr ""
+
+#: file_browser.py:176
+msgid "Cancel"
+msgstr ""
+
+#: file_browser.py:280
+msgid "Folder - double click to open"
+msgstr ""
+
+#: file_browser.py:300
+#, python-format
+msgid "No preview: %s"
+msgstr ""
+
+#: file_browser.py:309 __main__.py:349 __main__.py:1942
+#, python-format
+msgid "%d frames"
+msgstr ""
+
+#: file_browser.py:333
+#, python-format
+msgid "No such file: %s"
+msgstr ""
+
+#: gui_tooltips.py:44
+msgid "Select image file for processing"
+msgstr ""
+
+#: gui_tooltips.py:49
+msgid ""
+"Get image from clipboard.\n"
+"Grabbed image is saved into %TEMP%/today or $TMP/today directory and load "
+"for processing.\n"
+"Linux or BSD - install xclip"
+msgstr ""
+
+#: gui_tooltips.py:54
+msgid ""
+"Load first image from current directory.\n"
+"Use Home key instead"
+msgstr ""
+
+#: gui_tooltips.py:58
+msgid ""
+"Load previous image from current directory.\n"
+"Use PgUp key instead"
+msgstr ""
+
+#: gui_tooltips.py:62
+msgid ""
+"Load next image from current directory.\n"
+"Use PgDn key instead"
+msgstr ""
+
+#: gui_tooltips.py:66
+msgid ""
+"Load last image from current directory.\n"
+"Use End key instead"
+msgstr ""
+
+#: gui_tooltips.py:69
+msgid "Processing all files in current directory"
+msgstr ""
+
+#: gui_tooltips.py:72
+msgid "Processing only current file"
+msgstr ""
+
+#: gui_tooltips.py:76
+msgid "Format of the exported file (extension is added to the name)"
+msgstr ""
+
+#: gui_tooltips.py:81
+msgid ""
+"Perform all selected conversion for current file or all files in current "
+"directory"
+msgstr ""
+
+#: gui_tooltips.py:87
+msgid ""
+"Save all values into the configuration file (~/.config/quxel/"
+"settings.conf).\n"
+"Quxel loads it at start"
+msgstr ""
+
+#: gui_tooltips.py:91
+msgid "Load saved values of conversion"
+msgstr ""
+
+#: gui_tooltips.py:97
+msgid ""
+"Scale image, proportions are saved.\n"
+"Specify maximum dimensions of image or percent"
+msgstr ""
+
+#: gui_tooltips.py:103
+msgid ""
+"Take part of image. Select crop by:\n"
+"- absolute coordinate\n"
+"- absolute coorinate left-top corner plus width and height\n"
+"- gravity plus width and height plus offset.\n"
+"Remember point (0,0) is located in left-top corner of image."
+msgstr ""
+
+#: gui_tooltips.py:109
+msgid ""
+"Insert text on picture or add text at bottom.\n"
+"Text can be rotated, colored and with background.\n"
+"All font from OS are available"
+msgstr ""
+
+#: gui_tooltips.py:115
+msgid "Rotate picture by 90, 180, 270 degree or specify own angle of rotation"
+msgstr ""
+
+#: gui_tooltips.py:121
+msgid ""
+"Add border around picture.\n"
+"Specify width of horizontal and vertical border separately"
+msgstr ""
+
+#: gui_tooltips.py:124
+msgid "Convert into black-white or sepia"
+msgstr ""
+
+#: gui_tooltips.py:127
+msgid "Change contrast or change range of contrast"
+msgstr ""
+
+#: gui_tooltips.py:129
+msgid "Normalize of color level"
+msgstr ""
+
+#: gui_tooltips.py:132
+msgid "Make mirror of picture in vertical or horizotal or both direction"
+msgstr ""
+
+#: gui_tooltips.py:136
+msgid "Add vignette as on old photography or not the best lens"
+msgstr ""
+
+#: gui_tooltips.py:139
+msgid "Insert picture, eg. own logo, into picture"
+msgstr ""
+
+#: gui_tooltips.py:143
+msgid ""
+"Processing ImageMagick command.\n"
+"Works only on Linux OS"
+msgstr ""
+
+#: gui_tooltips.py:147
+msgid ""
+"If ON keep EXIF data\n"
+"if OFF EXIF data will be removed"
+msgstr ""
+
+#: gui_tooltips.py:152
+msgid "Display original image by IMdisplay or default image viewer of OS"
+msgstr ""
+
+#: gui_tooltips.py:155 gui_tooltips.py:162
+msgid "Select size of preview"
+msgstr ""
+
+#: gui_tooltips.py:159
+msgid "Display result image by IMdisplay or default image viewer of OS"
+msgstr ""
+
+#: gui_tooltips.py:167 gui_tooltips.py:310
+msgid "Execute only resize conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:173
+msgid ""
+"Select crop by absolute coordinate.\n"
+"Remember point (0,0) is located in left-top corner of image."
+msgstr ""
+
+#: gui_tooltips.py:179
+msgid ""
+"Select crop by absolute coorinate left-top corner plus width and height.\n"
+"Remember point (0,0) is located in left-top corner of image."
+msgstr ""
+
+#: gui_tooltips.py:185
+msgid ""
+"Select crop by gravity plus width and height plus offset.\n"
+"Remember point (0,0) is located in left-top corner of image."
+msgstr ""
+
+#: gui_tooltips.py:191
+msgid ""
+"x1 - horizontal position of left-top corner of crop\n"
+"Click left mouse button on preview in place of left-top corner"
+msgstr ""
+
+#: gui_tooltips.py:197
+msgid ""
+"y1 - vertical position of left-top corner of crop\n"
+"Click left mouse button on preview in place of left-top corner"
+msgstr ""
+
+#: gui_tooltips.py:203
+msgid ""
+"x2 - horizontal position of right-bottom corner of crop\n"
+"Click right mouse button on preview in place of left-top corner"
+msgstr ""
+
+#: gui_tooltips.py:209
+msgid ""
+"y2 - vertical position of right-bottom corner of crop\n"
+"Click right mouse button on preview in place of left-top corner"
+msgstr ""
+
+#: gui_tooltips.py:214
+msgid "x1 - horizontal position of left-top corner of crop"
+msgstr ""
+
+#: gui_tooltips.py:218
+msgid "y1 - vertical position of left-top corner of crop"
+msgstr ""
+
+#: gui_tooltips.py:220 gui_tooltips.py:228
+msgid "X - width of crop"
+msgstr ""
+
+#: gui_tooltips.py:221 gui_tooltips.py:229
+msgid "Y - height of crop"
+msgstr ""
+
+#: gui_tooltips.py:223
+msgid "dx - horizontal offset from gravity point"
+msgstr ""
+
+#: gui_tooltips.py:226
+msgid "dy - vertical offsef from gravity point"
+msgstr ""
+
+#: gui_tooltips.py:233
+msgid ""
+"Take size of crop from current picture.\n"
+"Crop will be 100% of original picture"
+msgstr ""
+
+#: gui_tooltips.py:237
+msgid "Refresh preview to see crop on picture"
+msgstr ""
+
+#: gui_tooltips.py:241
+msgid "Use gravity direction for select crop"
+msgstr ""
+
+#: gui_tooltips.py:245
+msgid "Execute only crop conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:248
+msgid "Click here and type text"
+msgstr ""
+
+#: gui_tooltips.py:249
+msgid "Text size"
+msgstr ""
+
+#: gui_tooltips.py:250
+msgid "Angle of text"
+msgstr ""
+
+#: gui_tooltips.py:251 __main__.py:2900
+msgid "Font"
+msgstr ""
+
+#: gui_tooltips.py:252
+msgid "Put text on picture"
+msgstr ""
+
+#: gui_tooltips.py:253
+msgid "Put text below picture"
+msgstr ""
+
+#: gui_tooltips.py:256
+msgid "Use gravity for putting text or Absolute position"
+msgstr ""
+
+#: gui_tooltips.py:260
+msgid "Use gravity direction for text placement"
+msgstr ""
+
+#: gui_tooltips.py:262
+msgid "Use background for text"
+msgstr ""
+
+#: gui_tooltips.py:264
+msgid "Add arrow between text and origin point"
+msgstr ""
+
+#: gui_tooltips.py:267 gui_tooltips.py:270
+msgid "Offset from gravity or absolute position"
+msgstr ""
+
+#: gui_tooltips.py:273
+msgid "Selected color of text and background"
+msgstr ""
+
+#: gui_tooltips.py:275
+msgid "Select color of text"
+msgstr ""
+
+#: gui_tooltips.py:277
+msgid "Select color of background"
+msgstr ""
+
+#: gui_tooltips.py:280
+msgid "Execute only adding text on current picture"
+msgstr ""
+
+#: gui_tooltips.py:285
+msgid "Select if want to use own angle of rotation"
+msgstr ""
+
+#: gui_tooltips.py:290
+msgid ""
+"Put angle of rotation. Rotation is in right direction.\n"
+"Background color is as choosed by Color button"
+msgstr ""
+
+#: gui_tooltips.py:294
+msgid "Selected color to fill a gap"
+msgstr ""
+
+#: gui_tooltips.py:298
+msgid "If OWN is choosed, select color to fill a gap."
+msgstr ""
+
+#: gui_tooltips.py:302
+msgid "Execute only rotate conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:306
+msgid "Put percent for rescale of picture"
+msgstr ""
+
+#: gui_tooltips.py:314
+msgid "Put width of vertical part of border"
+msgstr ""
+
+#: gui_tooltips.py:317
+msgid "Put width of horizontal part of border"
+msgstr ""
+
+#: gui_tooltips.py:319
+msgid "Selected color of border"
+msgstr ""
+
+#: gui_tooltips.py:320
+msgid "Select color of border"
+msgstr ""
+
+#: gui_tooltips.py:323
+msgid "Execute only add border conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:327
+msgid "Convert picture into gray scale - black-white"
+msgstr ""
+
+#: gui_tooltips.py:331
+msgid "Convert picture into sepia - old style silver based photography"
+msgstr ""
+
+#: gui_tooltips.py:335
+msgid "Put threshold of sepia, try values in range 80-95"
+msgstr ""
+
+#: gui_tooltips.py:339
+msgid "Execute only black-white/sepia conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:343
+msgid ""
+"Black point.\n"
+"Try values in range 0-0.2"
+msgstr ""
+
+#: gui_tooltips.py:346
+msgid ""
+"White point.\n"
+"Try values in range 0-0.2"
+msgstr ""
+
+#: gui_tooltips.py:351
+msgid "Enhance contrast of image by adjusting the span of the available colors"
+msgstr ""
+
+#: gui_tooltips.py:356
+msgid "Enhances the difference between lighter & darker values of the image"
+msgstr ""
+
+#: gui_tooltips.py:361
+msgid ""
+"Select power of reduce (negative values) or increase (positive values) "
+"contrast"
+msgstr ""
+
+#: gui_tooltips.py:366
+msgid "Execute only change contrast conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:369
+msgid "Normalize color channels"
+msgstr ""
+
+#: gui_tooltips.py:371
+msgid "Select channel for normalize"
+msgstr ""
+
+#: gui_tooltips.py:375
+msgid "Scale the minimum and maximum values to a full quantum range"
+msgstr ""
+
+#: gui_tooltips.py:379
+msgid "Execute only color normalize conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:382
+msgid "Mirror top-bottom"
+msgstr ""
+
+#: gui_tooltips.py:383
+msgid "Mirror left-right"
+msgstr ""
+
+#: gui_tooltips.py:386
+msgid "Execute only mirror conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:390
+msgid "Radius of the Gaussian blur effect"
+msgstr ""
+
+#: gui_tooltips.py:394
+msgid "Standard deviation of the Gaussian effect"
+msgstr ""
+
+#: gui_tooltips.py:397
+msgid "Horizontal offset of vignette"
+msgstr ""
+
+#: gui_tooltips.py:400
+msgid "Vertical offset of vignette"
+msgstr ""
+
+#: gui_tooltips.py:403
+msgid "Selected color of corners"
+msgstr ""
+
+#: gui_tooltips.py:406
+msgid "Select color of corners"
+msgstr ""
+
+#: gui_tooltips.py:410
+msgid "Execute only vignette conversion on current picture"
+msgstr ""
+
+#: gui_tooltips.py:414
+msgid "Select picture to put on picture"
+msgstr ""
+
+#: gui_tooltips.py:416
+msgid "Width picture"
+msgstr ""
+
+#: gui_tooltips.py:417
+msgid "Height picture"
+msgstr ""
+
+#: gui_tooltips.py:419
+msgid "Horizontal offset from gravity point"
+msgstr ""
+
+#: gui_tooltips.py:422
+msgid "Vertical offset from gravity point"
+msgstr ""
+
+#: gui_tooltips.py:425
+msgid "Use gravity for putting picture"
+msgstr ""
+
+#: gui_tooltips.py:428
+msgid "Execute only add logo on current picture"
+msgstr ""
+
+#: gui_tooltips.py:433
+msgid "Select picture to compose with main picture"
+msgstr ""
+
+#: gui_tooltips.py:436
+msgid "Join picture at bottom"
+msgstr ""
+
+#: gui_tooltips.py:438
+msgid "Join picture at right"
+msgstr ""
+
+#: gui_tooltips.py:441
+msgid "Autoresize picture if dimensions are not equal"
+msgstr ""
+
+#: gui_tooltips.py:444
+msgid "Selected color to fill gap"
+msgstr ""
+
+#: gui_tooltips.py:446
+msgid "Select color of gap"
+msgstr ""
+
+#: gui_tooltips.py:448
+msgid "Join picture on right and move to top"
+msgstr ""
+
+#: gui_tooltips.py:451
+msgid "Join picture at bottom and move to left"
+msgstr ""
+
+#: gui_tooltips.py:454
+msgid "Join picture and move to center"
+msgstr ""
+
+#: gui_tooltips.py:457
+msgid "Join picture at bottom and move to right"
+msgstr ""
+
+#: gui_tooltips.py:460
+msgid "Join picture on right and move to bottom"
+msgstr ""
+
+#: gui_tooltips.py:464
+msgid "Execute compose picture with current main picture"
+msgstr ""
+
+#: gui_tooltips.py:468
+msgid "Display image to join by IMdisplay or default image viewer of OS"
+msgstr ""
+
+#: gui_tooltips.py:472
+msgid "Rotate image according to its EXIF orientation tag"
+msgstr ""
+
+#: gui_tooltips.py:476
+msgid "Apply sharpening, blurring, saturation, gamma or brightness"
+msgstr ""
+
+#: gui_tooltips.py:480
+msgid ""
+"Enhancement operation: unsharp, sharpen, blur, saturate, gamma or brightness"
+msgstr ""
+
+#: gui_tooltips.py:484
+msgid ""
+"Radius for unsharp/sharpen/blur; percent for saturate/brightness; value for "
+"gamma"
+msgstr ""
+
+#: gui_tooltips.py:488
+msgid "Sigma for sharpen/blur; amount for unsharp"
+msgstr ""
+
+#: gui_tooltips.py:492
+msgid "Convert to pure black and white using a percentage threshold"
+msgstr ""
+
+#: gui_tooltips.py:496
+msgid "Insert a ready-made ImageMagick option into the custom command"
+msgstr ""
+
+#: gui_tooltips.py:501
+msgid ""
+"Write the exported file next to the source image.\n"
+"Turn off to pick another folder below"
+msgstr ""
+
+#: gui_tooltips.py:508
+msgid ""
+"Folder the exported file is written to.\n"
+"A relative path is resolved against the source image folder"
+msgstr ""
+
+#: gui_tooltips.py:514
+msgid "Choose the export folder"
+msgstr ""
+
+#: gui_tooltips.py:519
+#, python-brace-format
+msgid ""
+"Name of the exported file; {name} expands to the source file name.\n"
+"The format extension is appended when you leave it out"
+msgstr ""
+
+#: gui_tooltips.py:525
+msgid "Open the folder holding the last exported file"
+msgstr ""
+
+#: gui_tooltips.py:530
+msgid ""
+"Animated GIF pipeline. All actions coalesce frames first and re-pack with "
+"-layers Optimize.\n"
+"Trim side margins uses the first frame's corner color and -define "
+"trim:edges=east,west -trim -layers TrimBounds"
+msgstr ""
+
+#: gui_tooltips.py:536
+msgid "Delay in 1/100 s for speed/loop, or fuzz percentage for shrink"
+msgstr ""
+
+#: gui_tooltips.py:540
+msgid "Number of colors to keep for shrink (e.g. 64)"
+msgstr ""
+
+#: gui_tooltips.py:544
+msgid ""
+"resize = smooth; sample = nearest-neighbor for pixel art; shrink_only adds "
+">; cover adds ^ + -extent"
+msgstr ""
+
+#: gui_tooltips.py:548
+msgid "Geometry such as 50%, 320x, or 800x600 for cover mode"
+msgstr ""
+
+#: gui_tooltips.py:552
+msgid ""
+"Curated ImageMagick flags for JPG/WebP web delivery or transparent "
+"backgrounds"
+msgstr ""
+
+#: gui_tooltips.py:556
+msgid ""
+"Target size (300KB), quality (85), or fuzz percentage (5) depending on preset"
+msgstr ""
+
+#: __main__.py:313 __main__.py:373 __main__.py:3635
+msgid "Result"
+msgstr ""
+
+#: __main__.py:475
+msgid "Open an image to see where it will be saved"
+msgstr ""
+
+#: __main__.py:509
+msgid "Select export folder"
+msgstr ""
+
+#: __main__.py:523 __main__.py:692 __main__.py:781 __main__.py:811
+#: __main__.py:835 __main__.py:879 __main__.py:980 __main__.py:1179
+msgid "Processing"
+msgstr ""
+
+#: __main__.py:544
+msgid "of"
+msgstr ""
+
+#: __main__.py:551 __main__.py:706 __main__.py:800 __main__.py:824
+#: __main__.py:853 __main__.py:887 __main__.py:996 __main__.py:1197
+msgid "done"
+msgstr ""
+
+#: __main__.py:551
+msgid "Finished with errors"
+msgstr ""
+
+#: __main__.py:556
+msgid "Processing errors"
+msgstr ""
+
+#: __main__.py:696
+msgid "No image to process"
+msgstr ""
+
+#: __main__.py:758
+msgid "Delay (1/100s)"
+msgstr ""
+
+#: __main__.py:759
+msgid "Fuzz %"
+msgstr ""
+
+#: __main__.py:759
+msgid "Colors"
+msgstr ""
+
+#: __main__.py:778 __main__.py:809 __main__.py:833
+msgid "Open an image first"
+msgstr ""
+
+#: __main__.py:778 __main__.py:803 __main__.py:809 __main__.py:827
+#: __main__.py:833 __main__.py:856
+msgid "GIF & Web"
+msgstr ""
+
+#: __main__.py:795 __main__.py:1270 __main__.py:1286 __main__.py:1896
+#: __main__.py:1950 __main__.py:1972 __main__.py:3959 __main__.py:3960
+msgid "Ready"
+msgstr ""
+
+#: __main__.py:802 __main__.py:826 __main__.py:855 __main__.py:890
+msgid "Error"
+msgstr ""
+
+#: __main__.py:891 __main__.py:3254
+msgid "Custom command"
+msgstr ""
+
+#: __main__.py:1203
+msgid "Select picture for composing"
+msgstr ""
+
+#: __main__.py:1215
+msgid "Select logo picture for inserting"
+msgstr ""
+
+#: __main__.py:1230
+msgid "Select picture for processing"
+msgstr ""
+
+#: __main__.py:1281
+msgid "Drop to open"
+msgstr ""
+
+#: __main__.py:1363
+msgid ""
+"Sorry, nothing in clipboard\n"
+"Or xclip (X11) or wl-clipboard (Wayland) is not installed\n"
+" Install xclip or wl-clipboard and try again!"
+msgstr ""
+
+#: __main__.py:1365
+msgid "Missing package"
+msgstr ""
+
+#: __main__.py:1824
+msgid "License"
+msgstr ""
+
+#: __main__.py:2022
+msgid "No file selected"
+msgstr ""
+
+#: __main__.py:2183
+msgid "No tool enabled"
+msgstr ""
+
+#: __main__.py:2195 __main__.py:2511
+msgid "No image"
+msgstr ""
+
+#: __main__.py:2214
+msgid "None"
+msgstr ""
+
+#: __main__.py:2285 __main__.py:2873 __main__.py:3133
+msgid "dx"
+msgstr ""
+
+#: __main__.py:2286 __main__.py:2874 __main__.py:3137
+msgid "dy"
+msgstr ""
+
+#: __main__.py:2298
+msgid "x"
+msgstr ""
+
+#: __main__.py:2299
+msgid "y"
+msgstr ""
+
+#: __main__.py:2440
+msgid "Export"
+msgstr ""
+
+#: __main__.py:2491
+msgid "Clipboard"
+msgstr ""
+
+#: __main__.py:2516
+msgid "Save"
+msgstr ""
+
+#: __main__.py:2519
+msgid "Load"
+msgstr ""
+
+#: __main__.py:2535
+msgid "Same folder as source"
+msgstr ""
+
+#: __main__.py:2560
+msgid "Format"
+msgstr ""
+
+#: __main__.py:2571
+msgid "This file"
+msgstr ""
+
+#: __main__.py:2574
+msgid "Whole folder"
+msgstr ""
+
+#: __main__.py:2577
+msgid "Run all"
+msgstr ""
+
+#: __main__.py:2585
+msgid "Open folder"
+msgstr ""
+
+#: __main__.py:2612
+msgid "Tools"
+msgstr ""
+
+#: __main__.py:2616
+msgid "Filter tools..."
+msgstr ""
+
+#: __main__.py:2648
+msgid ""
+"Open or drop an image, choose tools above,\n"
+"then press Run all or a tool's Execute button."
+msgstr ""
+
+#: __main__.py:2655 __main__.py:3549
+msgid "Scale/Resize"
+msgstr ""
+
+#: __main__.py:2668
+msgid "Max"
+msgstr ""
+
+#: __main__.py:2681
+msgid "Percent"
+msgstr ""
+
+#: __main__.py:2688 __main__.py:2802 __main__.py:2906 __main__.py:2980
+#: __main__.py:3005 __main__.py:3032 __main__.py:3063 __main__.py:3091
+#: __main__.py:3113 __main__.py:3146 __main__.py:3169 __main__.py:3260
+#: __main__.py:3330 __main__.py:3431 __main__.py:3472 __main__.py:3509
+#: __main__.py:3528
+msgid "Execute"
+msgstr ""
+
+#: __main__.py:2698 __main__.py:3546
+msgid "Crop"
+msgstr ""
+
+#: __main__.py:2705
+msgid "Two corners (x1, y1) and (x2, y2)"
+msgstr ""
+
+#: __main__.py:2709
+msgid "Upper left (click left)"
+msgstr ""
+
+#: __main__.py:2717
+msgid "Lower right (click right)"
+msgstr ""
+
+#: __main__.py:2729
+msgid "Origin (x1,y1) and size (X, Y)"
+msgstr ""
+
+#: __main__.py:2750
+msgid "Offset (dx,dy), size (X, Y) and gravity"
+msgstr ""
+
+#: __main__.py:2781 __main__.py:2887 __main__.py:3216 __main__.py:3358
+msgid "Center"
+msgstr ""
+
+#: __main__.py:2800
+msgid "From image"
+msgstr ""
+
+#: __main__.py:2842
+msgid "Add text"
+msgstr ""
+
+#: __main__.py:2847
+msgid "Inside"
+msgstr ""
+
+#: __main__.py:2854
+msgid "Outside"
+msgstr ""
+
+#: __main__.py:2860 __main__.py:2904
+msgid "Background"
+msgstr ""
+
+#: __main__.py:2863
+msgid "Arrow"
+msgstr ""
+
+#: __main__.py:2867
+msgid "Gravity"
+msgstr ""
+
+#: __main__.py:2898
+msgid "Color test"
+msgstr ""
+
+#: __main__.py:2902
+msgid "Height"
+msgstr ""
+
+#: __main__.py:2943 __main__.py:2967 __main__.py:3560
+msgid "Custom"
+msgstr ""
+
+#: __main__.py:2960 __main__.py:3550
+msgid "Rotate"
+msgstr ""
+
+#: __main__.py:2976 __main__.py:3002 __main__.py:3143 __main__.py:3346
+msgid "Color"
+msgstr ""
+
+#: __main__.py:2990 __main__.py:3557
+msgid "Border"
+msgstr ""
+
+#: __main__.py:3019 __main__.py:3021
+msgid "Black-white"
+msgstr ""
+
+#: __main__.py:3022
+msgid "Sepia"
+msgstr ""
+
+#: __main__.py:3027
+msgid "Threshold"
+msgstr ""
+
+#: __main__.py:3047 __main__.py:3053 __main__.py:3552
+msgid "Contrast"
+msgstr ""
+
+#: __main__.py:3050
+msgid "Stretch"
+msgstr ""
+
+#: __main__.py:3060
+msgid "Black"
+msgstr ""
+
+#: __main__.py:3061
+msgid "White"
+msgstr ""
+
+#: __main__.py:3079
+msgid "Color normalize"
+msgstr ""
+
+#: __main__.py:3082
+msgid "Normalize"
+msgstr ""
+
+#: __main__.py:3085
+msgid "AutoLevel"
+msgstr ""
+
+#: __main__.py:3087
+msgid "Channel:"
+msgstr ""
+
+#: __main__.py:3104 __main__.py:3548
+msgid "Mirror"
+msgstr ""
+
+#: __main__.py:3123 __main__.py:3555
+msgid "Vignette"
+msgstr ""
+
+#: __main__.py:3125
+msgid "Radius"
+msgstr ""
+
+#: __main__.py:3129
+msgid "Sigma"
+msgstr ""
+
+#: __main__.py:3163 __main__.py:3558
+msgid "Logo"
+msgstr ""
+
+#: __main__.py:3166 __main__.py:3302
+msgid "File selection"
+msgstr ""
+
+#: __main__.py:3178
+msgid ""
+"Width\n"
+"Height"
+msgstr ""
+
+#: __main__.py:3179
+msgid ""
+"Offset\n"
+"(dx,dy)"
+msgstr ""
+
+#: __main__.py:3257
+msgid "Clear"
+msgstr ""
+
+#: __main__.py:3272
+msgid "Insert"
+msgstr ""
+
+#: __main__.py:3296 __main__.py:3559
+msgid "Compose"
+msgstr ""
+
+#: __main__.py:3308 __main__.py:3364
+msgid "Bottom"
+msgstr ""
+
+#: __main__.py:3315 __main__.py:3361
+msgid "Right"
+msgstr ""
+
+#: __main__.py:3322
+msgid "Autoresize"
+msgstr ""
+
+#: __main__.py:3352
+msgid "Top"
+msgstr ""
+
+#: __main__.py:3355
+msgid "Left"
+msgstr ""
+
+#: __main__.py:3405
+msgid "EXIF auto-orient"
+msgstr ""
+
+#: __main__.py:3407
+msgid "Apply orientation"
+msgstr ""
+
+#: __main__.py:3414 __main__.py:3554
+msgid "Enhance"
+msgstr ""
+
+#: __main__.py:3423
+msgid "Value 1"
+msgstr ""
+
+#: __main__.py:3427
+msgid "Value 2"
+msgstr ""
+
+#: __main__.py:3443 __main__.py:3561
+msgid "Keep EXIF"
+msgstr ""
+
+#: __main__.py:3446
+msgid "EXIF metadata is copied from the source into the exported file."
+msgstr ""
+
+#: __main__.py:3456
+msgid "GIF & Web quick actions"
+msgstr ""
+
+#: __main__.py:3462
+msgid "Animated GIF - actions"
+msgstr ""
+
+#: __main__.py:3496
+msgid "Animated GIF - resize"
+msgstr ""
+
+#: __main__.py:3518
+msgid "Web export presets"
+msgstr ""
+
+#: __main__.py:3539
+msgid "ImageMagick CLI not found in PATH"
+msgstr ""
+
+#: __main__.py:3547
+msgid "Auto-orient"
+msgstr ""
+
+#: __main__.py:3551
+msgid "Black&white"
+msgstr ""
+
+#: __main__.py:3553
+msgid "Colors normalize"
+msgstr ""
+
+#: __main__.py:3556
+msgid "Text"
+msgstr ""
+
+#: __main__.py:3599
+msgid "Original"
+msgstr ""
+
+#: __main__.py:3606 __main__.py:3642
+msgid "View"
+msgstr ""
+
+#: __main__.py:3680
+msgid "Source"
+msgstr ""
+
+#: __main__.py:3681
+msgid "Dimensions"
+msgstr ""
+
+#: __main__.py:3682
+msgid "File size"
+msgstr ""
+
+#: __main__.py:3683
+msgid "Format / mode"
+msgstr ""
+
+#: __main__.py:3684
+msgid "Active tools"
+msgstr ""
+
+#: __main__.py:3685
+msgid "Last output"
+msgstr ""
+
+#: __main__.py:3686
+msgid "Export folder"
+msgstr ""
+
+#: __main__.py:3687
+msgid "Preview size"
+msgstr ""
+
+#: __main__.py:3695
+msgid "Pipeline preview"
+msgstr ""
+
+#: __main__.py:3702
+msgid "Details"
+msgstr ""
+
+#: __main__.py:3707
+msgid "Activity"
+msgstr ""
+
+#: __main__.py:3714
+msgid "IM flags"
+msgstr ""
+
+#: __main__.py:3980
+msgid "New version of Quxel is available"
+msgstr ""

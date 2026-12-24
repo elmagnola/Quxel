@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Quxel
+GenericName=Image editor
+Comment=Nice GUI for ImageMagick and Pillow
+Exec=quxel %F
+Icon=quxel
+Terminal=false
+Categories=Graphics;Photography;2DGraphics;RasterGraphics;
+MimeType=image/jpeg;image/png;image/tiff;image/gif;image/webp;
+StartupNotify=true
+StartupWMClass=quxel

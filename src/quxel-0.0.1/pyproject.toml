@@ -1,0 +1,51 @@
+[project]
+name = "quxel"
+description = "Nice GUI for ImageMagick and Pillow"
+authors = [
+    { name = "Tomasz Łuczak", email = "tlu@team-tl.pl" },
+]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "darkdetect",
+    "FindSystemFontsFilename",
+    "pillow",
+    "pywin32; platform_system=='Windows'",
+    "pyperclipimg; platform_system=='Linux' or platform_system=='Darwin' or platform_system=='Windows'",
+    "requests",
+    "tkinterdnd2",
+    "ttkbootstrap>=2.0.0",
+    "wand",
+]
+classifiers=[
+        "Development Status :: 5 - Production/Stable",
+        "Programming Language :: Python",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
+        "Operating System :: MacOS",
+        "Operating System :: Microsoft :: Windows",
+        "Operating System :: Unix",
+]
+dynamic = ["version"]
+
+[project.urls]
+Source = "https://github.com/TeaM-TL/Quxel/"
+Tracker = "https://github.com/TeaM-TL/Quxel/issues/"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = { attr = "quxel.version.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["quxel*"]
+
+[project.gui-scripts]
+quxel = "quxel:main"

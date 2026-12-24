@@ -1,0 +1,1063 @@
+# Polish translation of FotoKilof
+# Copyright (C) 2019-2023 Tomasz Łuczak
+# Tomasz Łuczak <tlu@team-tl.pl>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: FotoKilof\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-07 23:14+0100\n"
+"PO-Revision-Date: 2025-01-07 23:19+0100\n"
+"Last-Translator: Tomasz Łuczak\n"
+"Language-Team: \n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 "
+"|| n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-Basepath: ../../..\n"
+
+#: __main__.py:323 __main__.py:484 __main__.py:498 __main__.py:519
+#: __main__.py:533 __main__.py:549 __main__.py:565 __main__.py:581
+#: __main__.py:601 __main__.py:617 __main__.py:639 __main__.py:714
+#: __main__.py:735 __main__.py:801
+msgid "Processing"
+msgstr "Przetwarzanie"
+
+#: __main__.py:465
+msgid "of"
+msgstr "z"
+
+#: __main__.py:474 __main__.py:493 __main__.py:514 __main__.py:528
+#: __main__.py:544 __main__.py:560 __main__.py:576 __main__.py:596
+#: __main__.py:612 __main__.py:634 __main__.py:656 __main__.py:730
+#: __main__.py:761 __main__.py:819
+msgid "done"
+msgstr "Gotowe"
+
+#: __main__.py:825
+msgid "Select picture for composing"
+msgstr "Wybierz plik do dołączenia"
+
+#: __main__.py:837
+msgid "Select logo picture for inserting"
+msgstr "Wybierz plik logo"
+
+#: __main__.py:852
+msgid "Select picture for processing"
+msgstr "Wybierz plik do przetwarzania"
+
+#: __main__.py:876 __main__.py:885
+msgid "All graphics files"
+msgstr "Wszystkie pliki graficzne"
+
+#: __main__.py:877 __main__.py:888
+msgid "JPG files"
+msgstr "Pliki JPG"
+
+#: __main__.py:878 __main__.py:889
+msgid "PNG files"
+msgstr "Pliki PNG"
+
+#: __main__.py:879 __main__.py:890
+msgid "TIFF files"
+msgstr "Pliki TIFF"
+
+#: __main__.py:880 __main__.py:891
+msgid "ALL types"
+msgstr "Wszystkie pliki"
+
+#: __main__.py:986
+msgid ""
+"Sorry, nothing in clipboard\n"
+"Or xclip (X11) or wl-clipboard (Wayland) is not installed\n"
+" Install xclip or wl-clipboard and try again!"
+msgstr ""
+"Nic nie ma w schowku\n"
+"Albo xclip (X11) lub wl-clipboard (Wayland) nie jest zainstalowany\n"
+"Zainstaluj xclip lub wl-clipboard is próbuj ponownie!"
+
+#: __main__.py:988
+msgid "Missing package"
+msgstr "Brakujący pakiet"
+
+#: __main__.py:1405
+msgid "License"
+msgstr "Licencja"
+
+#: __main__.py:1558 __main__.py:3467
+msgid "Ready"
+msgstr "Gotów"
+
+#: __main__.py:1583
+msgid "No file selected"
+msgstr "Nie wybrano pliku"
+
+#: __main__.py:1829 __main__.py:2516 __main__.py:2809
+msgid "dx"
+msgstr "dx"
+
+#: __main__.py:1830 __main__.py:2517 __main__.py:2813
+msgid "dy"
+msgstr "dy"
+
+#: __main__.py:1842
+msgid "x"
+msgstr "x"
+
+#: __main__.py:1843
+msgid "y"
+msgstr "y"
+
+#: __main__.py:1988
+msgid "Image"
+msgstr "Obrazek"
+
+#: __main__.py:1993 __main__.py:2842 __main__.py:2956
+msgid "File selection"
+msgstr "Wybór pliku"
+
+#: __main__.py:1997
+msgid "Clipboard"
+msgstr "Ze schowka"
+
+#: __main__.py:2002
+msgid "First"
+msgstr "Pierwszy"
+
+#: __main__.py:2008
+msgid "Previous"
+msgstr "Poprzedni"
+
+#: __main__.py:2013
+msgid "Next"
+msgstr "Następny"
+
+#: __main__.py:2016
+msgid "Last"
+msgstr "Ostatni"
+
+#: __main__.py:2031 __main__.py:2048
+msgid "Execute all"
+msgstr "Wykonaj wszystko"
+
+#: __main__.py:2036
+msgid "Folder"
+msgstr "Folder"
+
+#: __main__.py:2042
+msgid "File"
+msgstr "Plik"
+
+#: __main__.py:2063
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: __main__.py:2067
+msgid "Save"
+msgstr "Zapisz"
+
+#: __main__.py:2070
+msgid "Load"
+msgstr "Wczytaj"
+
+#: __main__.py:2084
+msgid "Tools"
+msgstr "Narzędzia"
+
+#: __main__.py:2089
+msgid "Scaling/Resize"
+msgstr "Skalowanie"
+
+#: __main__.py:2098 __main__.py:2302
+msgid "Crop"
+msgstr "Wycinek"
+
+#: __main__.py:2107
+msgid "Text"
+msgstr "Tekst"
+
+#: __main__.py:2116 __main__.py:2632
+msgid "Rotate"
+msgstr "Obrót"
+
+#: __main__.py:2125 __main__.py:2674
+msgid "Border"
+msgstr "Ramka"
+
+#: __main__.py:2134
+msgid "Black&white"
+msgstr "Czarno-białe"
+
+#: __main__.py:2142
+msgid "Colors normalize"
+msgstr "Normalizacja kolorów"
+
+#: __main__.py:2151 __main__.py:2723 __main__.py:2729
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: __main__.py:2160 __main__.py:2780
+msgid "Mirror"
+msgstr "Odbicie lustrzane"
+
+#: __main__.py:2169 __main__.py:2839
+msgid "Logo"
+msgstr "Logo"
+
+#: __main__.py:2178 __main__.py:2615 __main__.py:2642
+msgid "Custom"
+msgstr "Własne"
+
+#: __main__.py:2187 __main__.py:2799
+msgid "Vignette"
+msgstr "Winieta"
+
+#: __main__.py:2196
+msgid "EXIF"
+msgstr "EXIF"
+
+#: __main__.py:2205 __main__.py:2950
+msgid "Compose"
+msgstr "Kompozycja"
+
+#: __main__.py:2243
+msgid ""
+"Open file for processing\n"
+"Select tools for conversion\n"
+"Execute conversion or perform all conversion in one run"
+msgstr ""
+"Otwórz plik do przetwarzania\n"
+"Wybierz narzędzia przetwarzania\n"
+"Wykonaj konwersję lub uruchom wszystkie konwersje na raz"
+
+#: __main__.py:2250
+msgid "Scale/Resize"
+msgstr "Skalowanie"
+
+#: __main__.py:2264
+msgid "Max"
+msgstr "Maks"
+
+#: __main__.py:2275
+msgid "Percent"
+msgstr "Procenty"
+
+#: __main__.py:2281 __main__.py:2441 __main__.py:2591 __main__.py:2652
+#: __main__.py:2689 __main__.py:2711 __main__.py:2739 __main__.py:2767
+#: __main__.py:2789 __main__.py:2822 __main__.py:2845 __main__.py:2936
+#: __main__.py:2984
+msgid "Execute"
+msgstr "Wykonaj"
+
+#: __main__.py:2309
+msgid "Coordinates (x1, y1) and (x2, y2)"
+msgstr "Współrzędne (x1, y1) i (x2, y2)"
+
+#: __main__.py:2313
+msgid ""
+"Left Upper\n"
+"corner\n"
+"Click left"
+msgstr ""
+"Lewy górny\n"
+"narożnik\n"
+"Kliknij lewym"
+
+#: __main__.py:2321
+msgid ""
+"Right Lower\n"
+"corner\n"
+"Click right"
+msgstr ""
+"Prawy dolny\n"
+"narożnik\n"
+"Kliknij prawym"
+
+#: __main__.py:2333
+msgid "Origin (x1,y1) and dimensions (X, Y)"
+msgstr "Współrzędne (x1, y1) i wielkość (X, Y)"
+
+#: __main__.py:2353
+msgid ""
+"Offset (dx,dy), dimensions (X, Y)\n"
+"and gravity"
+msgstr ""
+"Przesunięcie (dx, dy), wielkość (X, Y)\n"
+"i grawitacja)"
+
+#: __main__.py:2400 __main__.py:2552 __main__.py:2892 __main__.py:3012
+msgid "Center"
+msgstr "Środek"
+
+#: __main__.py:2436 __main__.py:3038 __main__.py:3086 __main__.py:3118
+msgid "Preview"
+msgstr "Podgląd"
+
+#: __main__.py:2439
+msgid "From image"
+msgstr "Z obrazka"
+
+#: __main__.py:2480
+msgid "Add text"
+msgstr "Dodaj tekst"
+
+#: __main__.py:2489
+msgid "Inside"
+msgstr "Wewnątrz"
+
+#: __main__.py:2496
+msgid "Outside"
+msgstr "Zewnątrz"
+
+#: __main__.py:2502 __main__.py:2589
+msgid "Background"
+msgstr "Tło"
+
+#: __main__.py:2505
+msgid "Arrow"
+msgstr "Strzałka"
+
+#: __main__.py:2509
+msgid "Gravity"
+msgstr "Grawitacja"
+
+#: __main__.py:2583
+msgid "Color test"
+msgstr "Test koloru"
+
+#: __main__.py:2585 __main__.py:3325
+msgid "Font"
+msgstr "Font"
+
+#: __main__.py:2587
+msgid "Height"
+msgstr "Wysokość"
+
+#: __main__.py:2647 __main__.py:2676 __main__.py:2817 __main__.py:3004
+msgid "  "
+msgstr ""
+
+#: __main__.py:2649 __main__.py:2686 __main__.py:2819 __main__.py:3000
+msgid "Color"
+msgstr "Kolor"
+
+#: __main__.py:2703 __main__.py:2705
+msgid "Black-white"
+msgstr "Czarno-białe"
+
+#: __main__.py:2706
+msgid "Sepia"
+msgstr "Sepia"
+
+#: __main__.py:2726
+msgid "Stretch"
+msgstr "Rozciąganie"
+
+#: __main__.py:2736
+msgid "Black"
+msgstr "Czerń"
+
+#: __main__.py:2737
+msgid "White"
+msgstr "Biel"
+
+#: __main__.py:2755
+msgid "Color normalize"
+msgstr "Normalizacja kolorów"
+
+#: __main__.py:2758
+msgid "Normalize"
+msgstr "Normalizacja"
+
+#: __main__.py:2761
+msgid "AutoLevel"
+msgstr "AutoLevel"
+
+#: __main__.py:2763
+msgid "Channel:"
+msgstr "Kanał:"
+
+#: __main__.py:2801
+msgid "Radius"
+msgstr "Promień"
+
+#: __main__.py:2805
+msgid "Sigma"
+msgstr "Odchylenie"
+
+#: __main__.py:2854
+msgid ""
+"Width\n"
+"Height"
+msgstr ""
+"Szerokość\n"
+"Wysokość"
+
+#: __main__.py:2855
+msgid ""
+"Offset\n"
+"(dx,dy)"
+msgstr ""
+"Przesunięcie\n"
+"(dx, dy)"
+
+#: __main__.py:2930
+msgid "Custom command"
+msgstr "Własne polecenia"
+
+#: __main__.py:2933
+msgid "Clear"
+msgstr "Wyczyść"
+
+#: __main__.py:2962 __main__.py:3018
+msgid "Bottom"
+msgstr "Dół"
+
+#: __main__.py:2969 __main__.py:3015
+msgid "Right"
+msgstr "Prawo"
+
+#: __main__.py:2976
+msgid "Autoresize"
+msgstr "Autoskalowanie"
+
+#: __main__.py:3006
+msgid "Top"
+msgstr "Góra"
+
+#: __main__.py:3009
+msgid "Left"
+msgstr "Lewo"
+
+#: __main__.py:3081
+msgid "Original"
+msgstr "Oryginał"
+
+#: __main__.py:3112
+msgid "Result"
+msgstr "Wynik"
+
+#: __main__.py:3169
+msgid "Select image file for processing"
+msgstr "Wybór pliku obrazka do przetwarzania"
+
+#: __main__.py:3173
+msgid ""
+"Get image from clipboard.\n"
+"Grabbed image is saved into %TEMP%/today or $TMP/today directory and load "
+"for processing.\n"
+"Linux or BSD - install xclip"
+msgstr ""
+"Pobiera obrazek ze schowka.\n"
+"Pobrany obraz jest zapisywany w katalogu %TEMP%/today albo $TMP/today i "
+"wczytywany do przetwarzania.\n"
+"Linux or BSD - zainstaluj xclip (X11) lub wl-clipboard (Wayland)"
+
+#: __main__.py:3178
+msgid ""
+"Load first image from current directory.\n"
+"Use Home key instead"
+msgstr ""
+"Wczytuje pierwszy plik z bieżącego katalogu.\n"
+"Można użyć klawisza Home"
+
+#: __main__.py:3182
+msgid ""
+"Load previous image from current directory.\n"
+"Use PgUp key instead"
+msgstr ""
+"Wczytuje poprzedni plik z bieżącego katalogu.\n"
+"Można użyć klawisza PgUp"
+
+#: __main__.py:3186
+msgid ""
+"Load next image from current directory.\n"
+"Use PgDn key instead"
+msgstr ""
+"Wczytuje następny plik z bieżącego katalogu.\n"
+"Można użyć klawisza PgDn"
+
+#: __main__.py:3190
+msgid ""
+"Load last image from current directory.\n"
+"Use End key instead"
+msgstr ""
+"Wczytuje ostatni plik z bieżącego katalogu.\n"
+"Można użyć klawisza End"
+
+#: __main__.py:3192
+msgid "Processing all files in current directory"
+msgstr "Przetwarza wszystkie pliki w bieżącym katalogu"
+
+#: __main__.py:3193
+msgid "Processing only current file"
+msgstr "Przetwarza tylko bieżący plik"
+
+#: __main__.py:3194
+msgid "Selection of format output file; JPG, PNG or TIF"
+msgstr "Wybór formatu wyjściowego: JPG, PG lub TIF"
+
+#: __main__.py:3198
+msgid ""
+"Perform all selected conversion for current file or all files in current "
+"directory"
+msgstr ""
+"Uruchamia przetwarzanie wszystkich wybranych konwersji bieżącego pliku lub "
+"całego katalogu"
+
+#: __main__.py:3204
+msgid ""
+"Save all values into configuration file (~/.fotokilof.ini).\n"
+"FotoKilof will load it during starting"
+msgstr ""
+"Zapisuje ustawienia w pliku konfiguracyjnym (~/.fotokilof.ini).\n"
+"FotoKilof wczyta je podczas uruchamiania"
+
+#: __main__.py:3207
+msgid "Load saved values of conversion"
+msgstr "Wczytuje zapisane ustawienia konwersji"
+
+#: __main__.py:3212
+msgid ""
+"Scale image, proportions are saved.\n"
+"Specify maximum dimensions of image or percent"
+msgstr ""
+"Skalowanie obrazka, proporcje są zachowane.\n"
+"Należy podać maksymalne wymiary obrazka lub procent"
+
+#: __main__.py:3218
+msgid ""
+"Take part of image. Select crop by:\n"
+"- absolute coordinate\n"
+"- absolute coorinate left-top corner plus width and height\n"
+"- gravity plus width and height plus offset.\n"
+"Remember point (0,0) is located in left-top corner of image."
+msgstr ""
+"Pobranie wycinka z obrazka. Wycinek zaznaczamy przez:\n"
+"- współrzędne bezwzględne\n"
+"- współrzędne bezwzględne lewego-górnego narożnika plus szerokość i "
+"wysokość\n"
+"- kierunek grawitacji plus szerokość, wysokość i przesunięcie.\n"
+"Pamiętaj, że punkt (0,0) znajduje się w lewym górnym narożniku obrazka."
+
+#: __main__.py:3224
+msgid ""
+"Insert text on picture or add text at bottom.\n"
+"Text can be rotated, colored and with background.\n"
+"All font from OS are available"
+msgstr ""
+"Wstawia tekst na obrazek lub pod obrazek.\n"
+"Tekst może być obrócony, kolorowy lub z tłem.\n"
+"Dostępne są wszystkie foty systemowe"
+
+#: __main__.py:3229
+msgid "Rotate picture by 90, 180, 270 degree or specify own angle of rotation"
+msgstr "Obrót obrazka o 90, 180, 270 stopni lub podany kąt"
+
+#: __main__.py:3234
+msgid ""
+"Add border around picture.\n"
+"Specify width of horizontal and vertical border separately"
+msgstr ""
+"Dodaje ramkę wokół obrazka.\n"
+"Grubości poziomych i pionowych części ramek mogą być różne. Można dodać kolor"
+
+#: __main__.py:3237
+msgid "Convert into black-white or sepia"
+msgstr "Konwertuje obraz do czarno-białego albo do sepii"
+
+#: __main__.py:3238
+msgid "Change contrast or change range of contrast"
+msgstr "Zmienia kontrast lub zakres kontrastu"
+
+#: __main__.py:3239
+msgid "Normalize of color level"
+msgstr "Normalizacja kolorów"
+
+#: __main__.py:3242
+msgid "Make mirror of picture in vertical or horizotal or both direction"
+msgstr "Odbicie lustrzane w pionie lub w poziomie"
+
+#: __main__.py:3244
+msgid "Add vignette as on old photography or not the best lens"
+msgstr ""
+"Dodaje winietę jak na starych fotografiach lub przy nie najlepszym obiektywie"
+
+#: __main__.py:3245
+msgid "Insert picture, eg. own logo, into picture"
+msgstr "Wstawia obrazek, np. logo, na obrazek wynikowy"
+
+#: __main__.py:3246
+msgid ""
+"Processing ImageMagick command.\n"
+"Works only on Linux OS"
+msgstr ""
+"Wykonanie poleceń ImageMagick.\n"
+"Działa tylko w systemie Linux"
+
+#: __main__.py:3247
+msgid ""
+"If ON keep EXIF data\n"
+"if OFF EXIF data will be removed"
+msgstr ""
+"Jeśli włączone, to zachowane są dane EXIF\n"
+"Jeśli wyłączone, to dane EXIF zostaną usunięte"
+
+#: __main__.py:3251
+msgid "Display original image by IMdisplay or default image viewer of OS"
+msgstr ""
+"Wyświetla oryginalny obrazek w programie IMdisplay lub w domyślnej "
+"przeglądarce obrazków"
+
+#: __main__.py:3253 __main__.py:3258
+msgid "Select size of preview"
+msgstr "Wybór wielkość podglądu"
+
+#: __main__.py:3256
+msgid "Display result image by IMdisplay or default image viewer of OS"
+msgstr ""
+"Wyświetla wynikowy obrazek w programie IMdisplay lub w domyślnej "
+"przeglądarce obrazków"
+
+#: __main__.py:3260 __main__.py:3351
+msgid "Execute only resize conversion on current picture"
+msgstr "Wykonaj tylko przeskalowanie bieżącego obrazka"
+
+#: __main__.py:3265
+msgid ""
+"Select crop by absolute coordinate.\n"
+"Remember point (0,0) is located in left-top corner of image."
+msgstr ""
+"Pobranie wycinka z obrazka podając współrzędne bezwzględne\n"
+"Pamiętaj, że punkt (0,0) znajduje się w lewym górnym narożniku obrazka."
+
+#: __main__.py:3271
+msgid ""
+"Select crop by absolute coorinate left-top corner plus width and height.\n"
+"Remember point (0,0) is located in left-top corner of image."
+msgstr ""
+"Pobranie wycinka z obrazka podając współrzędne bezwzględne lewego-górnego "
+"narożnika plus szerokość i wysokość\n"
+"Pamiętaj, że punkt (0,0) znajduje się w lewym górnym narożniku obrazka."
+
+#: __main__.py:3277
+msgid ""
+"Select crop by gravity plus width and height plus offset.\n"
+"Remember point (0,0) is located in left-top corner of image."
+msgstr ""
+"Pobranie wycinka z obrazka podając kierunek grawitacji plus szerokość, "
+"wysokość i przesunięcie.\n"
+"Pamiętaj, że punkt (0,0) znajduje się w lewym górnym narożniku obrazka."
+
+#: __main__.py:3283
+msgid ""
+"x1 - horizontal position of left-top corner of crop\n"
+"Click left mouse button on preview in place of left-top corner"
+msgstr ""
+"x1 - pozycja pozioma lewego-górnego narożnika wycinka\n"
+"Kliknij lewym klawiszem myszy na podglądzie oryginału by zaznaczyć lewy-"
+"górny narożnik"
+
+#: __main__.py:3289
+msgid ""
+"y1 - vertical position of left-top corner of crop\n"
+"Click left mouse button on preview in place of left-top corner"
+msgstr ""
+"y1 - pozycja pionowa lewego-górnego narożnika wycinka\n"
+"Kliknij lewym klawiszem myszy na podglądzie oryginału by zaznaczyć lewy-"
+"górny narożnik"
+
+#: __main__.py:3295
+msgid ""
+"x2 - horizontal position of right-bottom corner of crop\n"
+"Click right mouse button on preview in place of left-top corner"
+msgstr ""
+"x2 - pozycja pozioma prawego-dolnego narożnika wycinka\n"
+"Kliknij prawym klawiszem myszy na podglądzie oryginału by zaznaczyć prawy-"
+"dolny narożnik"
+
+#: __main__.py:3301
+msgid ""
+"y2 - vertical position of right-bottom corner of crop\n"
+"Click right mouse button on preview in place of left-top corner"
+msgstr ""
+"y2 - pozycja pionowa prawego-dolnego narożnika wycinka\n"
+"Kliknij prawym klawiszem myszy na podglądzie orygiu by zaznaczyć prawy-dolny "
+"narożnik"
+
+#: __main__.py:3304
+msgid "x1 - horizontal position of left-top corner of crop"
+msgstr "x1 - pozycja pozioma lewego-górnego narożnika wycinka"
+
+#: __main__.py:3305
+msgid "y1 - vertical position of left-top corner of crop"
+msgstr "y1 - pozycja pionowa lewego-górnego narożnika wycinka"
+
+#: __main__.py:3306 __main__.py:3310
+msgid "X - width of crop"
+msgstr "X - szerokość wycinka"
+
+#: __main__.py:3307 __main__.py:3311
+msgid "Y - height of crop"
+msgstr "Y - wysokość wycinka"
+
+#: __main__.py:3308
+msgid "dx - horizontal offset from gravity point"
+msgstr "dx - poziome przesunięcie od punktu grawitacji"
+
+#: __main__.py:3309
+msgid "dy - vertical offsef from gravity point"
+msgstr "dy - pionowe przesunięcie od punktu grawitacji"
+
+#: __main__.py:3315
+#, python-format
+msgid ""
+"Take size of crop from current picture.\n"
+"Crop will be 100% of original picture"
+msgstr ""
+"Pobiera wielkość wycinka z bieżącego obrazka.\n"
+"Wycinek będzie miał 100 procent wielkości oryginału"
+
+#: __main__.py:3318
+msgid "Refresh preview to see crop on picture"
+msgstr "Odśwież podgląd by zobaczyć podgląd wycinka"
+
+#: __main__.py:3319
+msgid "Use gravity direction for select crop"
+msgstr "Użyj grawitacji dla wyboru wycinka"
+
+#: __main__.py:3320
+msgid "Execute only crop conversion on current picture"
+msgstr "Pobiera tylko wycinek z bieżącego obrazka"
+
+#: __main__.py:3322
+msgid "Click here and type text"
+msgstr "Kliknij tutaj i pisz"
+
+#: __main__.py:3323
+msgid "Text size"
+msgstr "Wielkość tekstu"
+
+#: __main__.py:3324
+msgid "Angle of text"
+msgstr "Kąt umieszczenia tekstu"
+
+#: __main__.py:3326
+msgid "Put text on picture"
+msgstr "Umieść tekst na rysunku"
+
+#: __main__.py:3327
+msgid "Put text below picture"
+msgstr "Umieść tekst pod rysunkiem"
+
+#: __main__.py:3328
+msgid "Use gravity for putting text or Absolute position"
+msgstr "Użyj grawitacji albo pozycji bezwzględnej dla umieszczenia tekstu"
+
+#: __main__.py:3329
+msgid "Use gravity direction for text placement"
+msgstr "Wybierz kierunek grawitacji dla umieszczenia tekstu"
+
+#: __main__.py:3330
+msgid "Use background for text"
+msgstr "Użyj tła dla tekstu"
+
+#: __main__.py:3331
+msgid "Add arrow between text and origin point"
+msgstr "Dodaj strzałkę pomiędzy punkt wstawienia tekstu a tekst"
+
+#: __main__.py:3332 __main__.py:3333
+msgid "Offset from gravity or absolute position"
+msgstr "Odstęp od punktu grawitacji lub pozycja bezwzględna"
+
+#: __main__.py:3334
+msgid "Selected color of text and background"
+msgstr "Wybrany kolor tekstu i tła"
+
+#: __main__.py:3335
+msgid "Select color of text"
+msgstr "Wybierz kolor tekstu"
+
+#: __main__.py:3336
+msgid "Select color of background"
+msgstr "Wybierz kolor tła"
+
+#: __main__.py:3337
+msgid "Execute only adding text on current picture"
+msgstr "Wykonaj tylko dodanie tekstu do obrazka"
+
+#: __main__.py:3339
+msgid "Select if want to use own angle of rotation"
+msgstr "Wybierz jeśli chcesz podać inny kąt obrotu"
+
+#: __main__.py:3343
+msgid ""
+"Put angle of rotation. Rotation is in right direction.\n"
+"Background color is as choosed by Color button"
+msgstr ""
+"Wstaw kąt obrotu. Obrót będzie w prawo\n"
+"Kolor tła jest taki jak wybrany przyciskiem Kolor"
+
+#: __main__.py:3346
+msgid "Selected color to fill a gap"
+msgstr "Wybrany kolor wypełnienia"
+
+#: __main__.py:3347
+msgid "If OWN is choosed, select color to fill a gap."
+msgstr "Jeśli wybrano Własne, wybierz kolor do wypełnienia pustej przestrzeni."
+
+#: __main__.py:3348
+msgid "Execute only rotate conversion on current picture"
+msgstr "Wykonaj tylko obrót bieżącego obrazka"
+
+#: __main__.py:3350
+msgid "Put percent for rescale of picture"
+msgstr "Podaj procent dla przeskalowania obrazka"
+
+#: __main__.py:3353
+msgid "Put width of vertical part of border"
+msgstr "Podaj szerokość pionowej części ramki"
+
+#: __main__.py:3354
+msgid "Put width of horizontal part of border"
+msgstr "Podaj szerokość poziomej części ramki"
+
+#: __main__.py:3355
+msgid "Selected color of border"
+msgstr "Wybrany kolor ramki"
+
+#: __main__.py:3356
+msgid "Select color of border"
+msgstr "Wybierz kolor ramki"
+
+#: __main__.py:3357
+msgid "Execute only add border conversion on current picture"
+msgstr "Wykonaj tylko dodanie ramki do bieżącego obrazka"
+
+#: __main__.py:3359
+msgid "Convert picture into gray scale - black-white"
+msgstr "Konwersja obrazka do skali szarości - jak zdjęcie czarno-białe"
+
+#: __main__.py:3361
+msgid "Convert picture into sepia - old style silver based photography"
+msgstr "Konwersja do sepii - stara srebrowa fotografia"
+
+#: __main__.py:3363
+msgid "Put threshold of sepia, try values in range 80-95"
+msgstr "Podaj punkt odcięcia dla sepii, spróbuj wartości w zakresie 80-95"
+
+#: __main__.py:3365
+msgid "Execute only black-white/sepia conversion on current picture"
+msgstr "Wykonuje tylko konwersję do odcieni szarości/sepii"
+
+#: __main__.py:3368
+msgid ""
+"Black point.\n"
+"Try values in range 0-0.2"
+msgstr ""
+"Punkt czerni.\n"
+"Spróbuj wartości w zakresie 0-0.2"
+
+#: __main__.py:3369
+msgid ""
+"White point.\n"
+"Try values in range 0-0.2"
+msgstr ""
+"Punkt bieli.\n"
+"Spróbuj wartości w zakresie 0-0.2"
+
+#: __main__.py:3372
+msgid "Enhance contrast of image by adjusting the span of the available colors"
+msgstr "Rozszerza zakres kontratu"
+
+#: __main__.py:3376
+msgid "Enhances the difference between lighter & darker values of the image"
+msgstr "Zwiększa różnice pomiędzy ciemnymi a jasnymi partiami obrazka"
+
+#: __main__.py:3381
+msgid ""
+"Select power of reduce (negative values) or increase (positive values) "
+"contrast"
+msgstr ""
+"Wybierz siłę osłabienia (ujemne wartości) lub wzmocnienia (dodatnie "
+"wartości) kontrastu"
+
+#: __main__.py:3385
+msgid "Execute only change contrast conversion on current picture"
+msgstr "Wykonaj tyko zmianę kontrastu tylko bieżącego obrazka"
+
+#: __main__.py:3388
+msgid "Normalize color channels"
+msgstr "Normalizacja kanałów kolorów"
+
+#: __main__.py:3389
+msgid "Select channel for normalize"
+msgstr "Wybierz kanał do normalizacji"
+
+#: __main__.py:3392
+msgid "Scale the minimum and maximum values to a full quantum range"
+msgstr "Skaluje minimalne i maksymalne wartości do pełnego zakresu"
+
+#: __main__.py:3396
+msgid "Execute only color normalize conversion on current picture"
+msgstr "Wykonuje tylko normalizację kolorów bieżącego obrazka"
+
+#: __main__.py:3399
+msgid "Mirror top-bottom"
+msgstr "Odbicie lustrzane góra-dół"
+
+#: __main__.py:3400
+msgid "Mirror left-right"
+msgstr "Odbicie lustrzane lewo-prawo"
+
+#: __main__.py:3401
+msgid "Execute only mirror conversion on current picture"
+msgstr "Wykonuje tylko odbicie lustrzane bieżącego obrazka"
+
+#: __main__.py:3403
+msgid "Radius of the Gaussian blur effect"
+msgstr "Promień rozmycia Gaussa"
+
+#: __main__.py:3404
+msgid "Standard deviation of the Gaussian effect"
+msgstr "Standardowe odchylenie dla efektu rozmycia"
+
+#: __main__.py:3405
+msgid "Horizontal offset of vignette"
+msgstr "Poziome przesunięcie winiety od krawędzi"
+
+#: __main__.py:3406
+msgid "Vertical offset of vignette"
+msgstr "Pionowe przesunięcie winiety od krawędzi"
+
+#: __main__.py:3407
+msgid "Selected color of corners"
+msgstr "Wybrany kolor narożników"
+
+#: __main__.py:3408
+msgid "Select color of corners"
+msgstr "Wybierz kolor narożników"
+
+#: __main__.py:3409
+msgid "Execute only vignette conversion on current picture"
+msgstr "Wykonaj tylko konwersję winiety bieżącego obrazka"
+
+#: __main__.py:3411
+msgid "Select picture to put on picture"
+msgstr "Wybierz obrazek do wstawienia na obrazek"
+
+#: __main__.py:3412
+msgid "Width picture"
+msgstr "Szerokość obrazka"
+
+#: __main__.py:3413
+msgid "Height picture"
+msgstr "Wysokość obrazka"
+
+#: __main__.py:3414
+msgid "Horizontal offset from gravity point"
+msgstr "Poziome przesunięcie od punktu grawitacji"
+
+#: __main__.py:3415
+msgid "Vertical offset from gravity point"
+msgstr "Pionowe przesunięcie od punktu grawitacji"
+
+#: __main__.py:3416
+msgid "Use gravity for putting picture"
+msgstr "Użyj grawitacji do umieszczenia obrazka"
+
+#: __main__.py:3417
+msgid "Execute only add logo on current picture"
+msgstr "Wykonaj tylko dodanie obrazka"
+
+#: __main__.py:3419
+msgid "Select picture to compose with main picture"
+msgstr "Wybór obrazka do kompozycji z głównym obrazkiem"
+
+#: __main__.py:3420
+msgid "Join picture at bottom"
+msgstr "Dołącz obrazek od dołu"
+
+#: __main__.py:3421
+msgid "Join picture at right"
+msgstr "Dołącz obrazek z prawej"
+
+#: __main__.py:3422
+msgid "Autoresize picture if dimensions are not equal"
+msgstr "Automatyczne skalowanie jeśli obrazki nie są tych samych rozmiarów"
+
+#: __main__.py:3423
+msgid "Selected color to fill gap"
+msgstr "Wybrany kolor tła do wypełnienia pustego obszaru"
+
+#: __main__.py:3424
+msgid "Select color of gap"
+msgstr "Wybierz kolor tła do wypełnienia pustego obszaru"
+
+#: __main__.py:3425
+msgid "Join picture on right and move to top"
+msgstr "Dołącz obrazek z prawej strony i dosuń do góry"
+
+#: __main__.py:3426
+msgid "Join picture at bottom and move to left"
+msgstr "Dołącz obrazek od dołu i przesuń do lewej"
+
+#: __main__.py:3427
+msgid "Join picture and move to center"
+msgstr "Dołącz obrazek i ustaw na środku"
+
+#: __main__.py:3428
+msgid "Join picture at bottom and move to right"
+msgstr "Dołącz obrazek od dołu i przesuń do prawej"
+
+#: __main__.py:3429
+msgid "Join picture on right and move to bottom"
+msgstr "Dołącz obrazek z prawej strony i dosuń do dołu"
+
+#: __main__.py:3430
+msgid "Execute compose picture with current main picture"
+msgstr "Wykonaj komponowanie tylko z bieżącym obrazkiem"
+
+#: __main__.py:3433
+msgid "Display image to join by IMdisplay or default image viewer of OS"
+msgstr ""
+"Wyświetla obrazek do dołączenia w programie IMdisplay lub w domyślnej "
+"przeglądarce obrazków"
+
+#: __main__.py:3485
+msgid "New version of FotoKilof is available"
+msgstr "Nowa wersja programu FotoKilof jest dostępna"
+
+#~ msgid "Screenshot"
+#~ msgstr "Zrzut ekranu"
+
+#~ msgid "SVG files"
+#~ msgstr "Pliki SVG"
+
+#~ msgid "Theme:"
+#~ msgstr "Wygląd:"
+
+#~ msgid "Flip"
+#~ msgstr "Pionowo"
+
+#~ msgid "Flop"
+#~ msgstr "Poziomo"
+
+#~ msgid "Select theme"
+#~ msgstr "Wybór motywu graficznego"
+
+#~ msgid "Preview color of border"
+#~ msgstr "Podgląd koloru ramki"
+
+#~ msgid "Error"
+#~ msgstr "Błąd"
+
+#~ msgid ""
+#~ "ImageMagick nor GraphicsMagick are not installed in you system. Is "
+#~ "impossible to process any graphics."
+#~ msgstr ""
+#~ "ImageMagick ani GraphicsMagick nie zostały znalezione w Twoim systemie. "
+#~ "Niestety nie można przetwarzać obrazków."
