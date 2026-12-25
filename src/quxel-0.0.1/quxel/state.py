@@ -145,7 +145,7 @@ class App:
         "rb_text_rotate_270", "rb_text_rotate_90", "rb_text_rotate_own", "root",
         "root_actions", "section_gif", "stage_details", "start_time",
         "status_bar", "style", "t_activity", "t_command",
-        "t_custom", "t_reference", "title_begin",
+        "t_custom", "t_reference", "title_begin", "top_tabs",
         "validation", "validationfloat", "validationint", "var_enhance_mode",
         "var_enhance_v1", "var_enhance_v2", "var_gif_action", "var_gif_geometry",
         "var_gif_param1", "var_gif_param2", "var_gif_resize_mode", "var_web_preset",

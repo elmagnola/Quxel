@@ -84,21 +84,44 @@ def create_root():
         pass
 
 
+def fit_top_tabs(_event=None):
+    """Match the top notebook's height to the visible tab.
+
+    ttk.Notebook reserves the tallest tab's height for every tab, which would
+    keep the empty export rows on screen while the File tab is active.
+    """
+    try:
+        current = app.top_tabs.select()
+        if not current:
+            return
+        tab = app.top_tabs.nametowidget(current)
+        height = max(1, tab.winfo_reqheight())
+        if int(app.top_tabs.cget("height")) != height:
+            app.top_tabs.configure(height=height)
+    except (TclError, AttributeError, ValueError):
+        pass
+
+
 def build_shell():
-    """Build the header, export bar, status bar and sidebar shell."""
+    """Build the tabbed top bar, status bar and sidebar shell."""
     ######################################################################
-    # Workspace layout: compact header, sidebar toolbox + active cards,
-    # top-aligned preview stage + details dock, slim status bar
+    # Workspace layout: tabbed file/export bar, sidebar toolbox + active
+    # cards, top-aligned preview stage + details dock, slim status bar
     ######################################################################
-    app.header_bar = ttk.Frame()
+    app.top_tabs = ttk.Notebook(bootstyle="default")
+    app.header_bar = ttk.Frame(app.top_tabs)
     app.header_flow = responsive.FlowFrame(app.header_bar, pad_x=4, pad_y=2)
     app.header_flow.pack(fill=X)
-    app.frame_export = ttk.Labelframe(text=_("Export"))
+    # File actions and export settings share one row of vertical space; only
+    # the active tab's content is laid out.
+    app.frame_export = ttk.Frame(app.top_tabs)
+    app.top_tabs.add(app.header_bar, text=_("File"))
+    app.top_tabs.add(app.frame_export, text=_("Export"))
     app.status_bar = ttk.Frame()
     app.main_paned = ttk.Panedwindow(orient=HORIZONTAL, bootstyle="default")
 
-    app.header_bar.pack(side=TOP, expand=0, fill=X)
-    app.frame_export.pack(side=TOP, expand=0, fill=X, padx=5, pady=(4, 0))
+    app.top_tabs.pack(side=TOP, expand=0, fill=X, padx=5, pady=(4, 0))
+    app.top_tabs.bind("<<NotebookTabChanged>>", fit_top_tabs)
     app.status_bar.pack(side=BOTTOM, expand=0, fill=X)
     app.main_paned.pack(side=TOP, expand=1, fill=BOTH)
 
@@ -169,10 +192,10 @@ def build_shell():
 
     app.frame_save = ttk.Frame(app.header_bar)
     app.b_last_save = ttk.Button(
-        app.frame_save, text=_("Save"), bootstyle="secondary-outline", command=save_settings
+        app.frame_save, text=_("Save Config"), bootstyle="secondary-outline", command=save_settings
     )
     app.b_last_read = ttk.Button(
-        app.frame_save, text=_("Load"), bootstyle="secondary-outline", command=load_settings
+        app.frame_save, text=_("Load Config"), bootstyle="secondary-outline", command=load_settings
     )
     app.b_last_save.pack(side=LEFT, padx=2)
     app.b_last_read.pack(side=LEFT, padx=2)
@@ -264,6 +287,9 @@ def build_shell():
         _var.trace_add("write", lambda *_args: update_export_path_label())
     app.co_apply_type.bind("<<ComboboxSelected>>", lambda _event: update_export_path_label())
     app.co_apply_type.bind("<<ComboboxSelected>>", lambda _event: schedule_live_preview())
+    for _flow in (app.header_flow, app.export_flow):
+        _flow.bind("<Configure>", fit_top_tabs, add="+")
+    fit_top_tabs()
 
     ####################################################################
     # Sidebar: categorized tool palette (compact) + active tool cards

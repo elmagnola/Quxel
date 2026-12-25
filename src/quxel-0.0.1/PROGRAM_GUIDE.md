@@ -12,7 +12,7 @@ transient state; there are no module-level mutable globals elsewhere.
 | `quxel/state.py` | `App` slots, `app` instance, `init_variables()` and `_()` translation |
 | `quxel/__main__.py` | bootstrap and startup order |
 | `quxel/startup.py` | final initialization (theme, settings, first image) and `root.mainloop()` |
-| `quxel/gui_shell.py` | root window, header bar, export bar, status bar, sidebar shell |
+| `quxel/gui_shell.py` | root window, tabbed File/Export bar, status bar, sidebar shell |
 | `quxel/gui_cards.py` | tool cards, GIF/Web quick actions and the categorized tool palette |
 | `quxel/gui_stage.py` | preview panes, details/activity/flags/command docks, bindings, tooltips, DnD |
 | `quxel/tool_panel.py` | palette toggles, active-card visibility and the details dock |
